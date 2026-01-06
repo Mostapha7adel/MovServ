@@ -1,0 +1,40 @@
+/* Custom Tailwind Config */
+.nile-blue { background-color: #1e40af; }
+.desert-gold { background-color: #d4af37; }
+.neutral-bg { background-color: #f9fafb; }
+
+/* Modern light theme variables */
+:root {
+    --bg-primary: #ffffff;
+    --bg-secondary: #fafbfc;
+    --bg-gradient-start: #f8fafc;
+    --bg-gradient-end: #e2e8f0;
+    --text-primary: #1e293b;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --border-light: #f1f5f9;
+    --accent-primary: #0ea5e9;
+    --accent-secondary: #0284c7;
+    --shadow-light: rgba(0, 0, 0, 0.05);
+    --shadow-medium: rgba(0, 0, 0, 0.1);
+    --shadow-heavy: rgba(0, 0, 0, 0.15);
+}
+
+/* Floating animation for images and frames */
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+}
+
+.animate-float {
+    animation: float 5s ease-in-out infinite;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    direction: rtl;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
